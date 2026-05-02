@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Court Legends | Join the Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-orange: #ff6b00;
+            --deep-black: #0f0f0f;
+            --surface-grey: #1a1a1a;
+            --pure-white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--deep-black);
+            color: var(--pure-white);
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1504450758481-7338eba7524a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 8vw, 5rem);
+            font-weight: 900;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            font-style: italic;
+            color: var(--primary-orange);
+            text-shadow: 4px 4px 15px rgba(0,0,0,0.6);
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 4vw, 1.5rem);
+            max-width: 800px;
+            margin-bottom: 40px;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        /* The "Join Now" Button */
+        .cta-btn {
+            background-color: var(--primary-orange);
+            color: white;
+            padding: 22px 60px;
+            font-size: 1.8rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-radius: 4px; /* Slightly sharp for a more "sporty" look */
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 0 20px rgba(255, 107, 0, 0.5);
+            border: none;
+            cursor: pointer;
+            animation: pulse-orange 2s infinite;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-5px);
+            background-color: #e65a00;
+            box-shadow: 0 10px 30px rgba(255, 107, 0, 0.8);
+        }
+
+        @keyframes pulse-orange {
+            0% { box-shadow: 0 0 0 0 rgba(255, 107, 0, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(255, 107, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 107, 0, 0); }
+        }
+
+        /* Features Section */
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 100px 5%;
+            background-color: var(--deep-black);
+        }
+
+        .card {
+            background: var(--surface-grey);
+            padding: 40px;
+            flex: 1;
+            min-width: 300px;
+            max-width: 400px;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+            border: 1px solid #333;
+        }
+
+        .card:hover {
+            border-color: var(--primary-orange);
+            transform: scale(1.03);
+        }
+
+        .card h3 {
+            color: var(--primary-orange);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        /* Final Call to Action */
+        .final-cta {
+            padding: 120px 20px;
+            text-align: center;
+            background: linear-gradient(180deg, #0f0f0f 0%, #1a1a1a 100%);
+        }
+
+        .final-cta h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            padding: 50px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #555;
+            border-top: 1px solid #222;
+        }
+
+        /* Responsive Fixes */
+        @media (max-width: 600px) {
+            .cta-btn {
+                width: 80%;
+                font-size: 1.4rem;
+                padding: 18px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Entry -->
+    <header class="hero">
+        <h1>Court Legends</h1>
+        <p>Don't just watch the game. Own the court, dominate the paint, and become a basketball legend.</p>
+        <a href="#join" class="cta-btn">Join Now</a>
+    </header>
+
+    <!-- Why Us -->
+    <section class="features">
+        <div class="card">
+            <h3>Elite PvP</h3>
+            <p>Challenge pro players worldwide in real-time 1v1 street matches.</p>
+        </div>
+        <div class="card">
+            <h3>Custom Gear</h3>
+            <p>Unlock legendary sneakers and jerseys to boost your stats.</p>
+        </div>
+        <div class="card">
+            <h3>Pro League</h3>
+            <p>Rise through the ranks and get drafted into the ultimate Pro League.</p>
+        </div>
+    </section>
+
+    <!-- Bottom Section -->
+    <section class="final-cta" id="join">
+        <h2>READY TO TAKE THE SHOT?</h2>
+        <p style="margin-bottom: 40px; color: #bbb;">The buzzer is about to sound. Join thousands of players now.</p>
+        <a href="#" class="cta-btn">Join Now</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 COURT LEGENDS GAMING. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+</body>
+</html>
